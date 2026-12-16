@@ -1,0 +1,4 @@
+.env
+/db/backup.local-private.sql
+/wp-content/uploads/
+/wp-content/upgrade/
